@@ -35,6 +35,6 @@ docs/
 | Activity | Deadline | Status |
 |------|-------------|--------|
 | Milestone 1: Requirements & Use Case Model  | 5 November 2026, by 5:00 PM | Done |
-| Milestone 2: System Design  | 19 November 2026, by 5:00 PM| Belum mula |
+| Milestone 2: System Design  | 19 November 2026, by 5:00 PM| Done |
 | Submission of Final Report  | 24 December 2026, by 5:00 PM| Belum mula |
 | Presentation  | 3 – 7 January 2027 |  |
